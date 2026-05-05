@@ -207,5 +207,5 @@ print(f"Predicted Sales: {sales:.2f}K units")
 
 ## Author
 
-**Mudassir** — CodeAlpha Data Science Intern  
+**Muhammad Asif Khan** — CodeAlpha Data Science Intern  
 [GitHub](https://github.com) · [LinkedIn](https://linkedin.com)
